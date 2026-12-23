@@ -1,0 +1,38 @@
+# dependencies
+/node_modules
+
+# Next.js build output
+/.next
+/out
+next-env.d.ts
+
+# production output
+/build
+
+# environment files (may hold secrets); only the example is shared
+.env*
+!.env.example
+
+# keys and certificates
+*.pem
+*.key
+
+# deployment tooling
+.vercel
+
+# test output
+/coverage
+
+# logs and caches
+*.log
+*.tsbuildinfo
+
+# editor and local tooling
+/.vscode
+/.idea
+/.claude
+
+# operating system files
+.DS_Store
+Thumbs.db
+Desktop.ini
