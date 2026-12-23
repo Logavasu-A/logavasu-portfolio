@@ -4,6 +4,10 @@ My personal portfolio: backend projects with architecture diagrams, technical sk
 
 [GitHub](https://github.com/Logavasu-A) · [LinkedIn](https://www.linkedin.com/in/logavasu) · [Email](mailto:logavasua@gmail.com)
 
+**Live site: [logavasu.vercel.app](https://logavasu.vercel.app)**
+
+![Preview of the portfolio](app/opengraph-image.jpg)
+
 ## Features
 
 - Short "Code. Build. Impact." intro, skipped for visitors who prefer reduced motion
@@ -41,7 +45,7 @@ Open http://localhost:3000.
 
 | Name                   | Purpose                                                                                                     |
 | ---------------------- | ----------------------------------------------------------------------------------------------------------- |
-| `NEXT_PUBLIC_SITE_URL` | Address of the live site, used for social share previews. Defaults to `http://localhost:3000`. |
+| `NEXT_PUBLIC_SITE_URL` | Address of the live site, used for social share previews. Defaults to `https://logavasu.vercel.app`. |
 
 Set it in your hosting provider's settings, or in a `.env.local` file on your computer.
 
@@ -60,6 +64,7 @@ Set it in your hosting provider's settings, or in a `.env.local` file on your co
 | Résumé                      | replace `public/Logavasu_A_Resume.pdf` (keep the name)    |
 | Photo                       | replace `public/profile.webp` (keep the name)             |
 | Page title, SEO             | `app/layout.tsx`                                          |
+| Social share image          | replace `app/opengraph-image.jpg` (1200 × 630)            |
 | Intro animation             | `app/components/PreLoader/`                               |
 
 ## Folder structure

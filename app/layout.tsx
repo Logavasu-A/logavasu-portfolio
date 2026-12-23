@@ -11,8 +11,8 @@ const syne = Syne({
 });
 
 // Set NEXT_PUBLIC_SITE_URL to the deployed domain (e.g. https://yourname.dev) so that
-// social share previews resolve absolute URLs. Falls back to localhost for development.
-const siteUrl = process.env.NEXT_PUBLIC_SITE_URL ?? "http://localhost:3000";
+// social share previews resolve absolute URLs. Falls back to the live site.
+const siteUrl = process.env.NEXT_PUBLIC_SITE_URL ?? "https://logavasu.vercel.app";
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
@@ -45,7 +45,7 @@ export const metadata: Metadata = {
     type: "website",
   },
   twitter: {
-    card: "summary",
+    card: "summary_large_image",
     title: "Logavasu A — Backend Developer",
     description:
       "RESTful APIs, authentication, Entity Framework Core, and PostgreSQL-backed systems.",
