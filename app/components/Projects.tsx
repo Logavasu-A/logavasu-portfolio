@@ -27,7 +27,7 @@ const Projects = () => {
               charSpace="mr-[0.001em]"
             />
             <p className="mt-6 max-w-[760px] text-[17px] font-medium leading-relaxed text-[#b7b8bd] md:text-[20px]">
-              Backend-first systems — a multi-tenant HR platform, a multi-branch printing business, a corporate TV dashboard and a garments platform API.
+              Backend-first systems — a multi-branch printing business, a corporate TV dashboard, a garments platform API and a multi-tenant HR platform.
             </p>
           </div>
         </div>

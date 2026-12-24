@@ -33,6 +33,11 @@ const ProjectEntry = ({ project, defaultOpen }: ProjectEntryProps) => {
                   <span className="text-[11px] font-bold uppercase tracking-[0.22em] text-[#8a5a1f]">
                     Project {project.number}
                   </span>
+                  {project.label && (
+                    <span className="inline-flex items-center rounded-full border border-[#8a5a1f]/30 bg-[#8a5a1f]/10 px-3 py-1 text-[12px] font-bold text-[#6f4716]">
+                      {project.label}
+                    </span>
+                  )}
                   {project.current && (
                     <span className="inline-flex items-center gap-2 rounded-full border border-[#0f766e]/30 bg-[#0f766e]/10 px-3 py-1 text-[10px] font-bold uppercase tracking-[0.16em] text-[#0f766e]">
                       <span

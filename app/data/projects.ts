@@ -16,6 +16,8 @@ export type Project = {
   name: string;
   tagline: string;
   role?: string;
+  /** Who the work was for, shown as a badge, e.g. "Personal project". */
+  label?: string;
   status?: string;
   current?: boolean;
   summary: string;
@@ -26,44 +28,15 @@ export type Project = {
 
 export const projects: Project[] = [
   {
-    id: "hrms",
-    number: "01",
-    name: "HRMS",
-    tagline: "Multi-Tenant Human Resource Management System",
-    summary:
-      "A platform where many companies manage their HR work, with each company's data kept separate using PostgreSQL Row-Level Security.",
-    highlights: [
-      "Developed an HR platform for employees, attendance, leave, payroll, recruitment, expenses and appraisals.",
-      "Built a separate platform console for company onboarding and security audit.",
-      "Designed role- and user-level access control with record scope and reviewed approvals of sensitive access.",
-      "Added password re-verification and maker-checker approval for payroll and bank details.",
-    ],
-    workflow: [
-      "Company onboarding",
-      "Admin sets roles and users",
-      "Daily HR operations",
-      "Approvals and payroll",
-      "Reports and audit",
-    ],
-    technologies: [
-      "Java 21",
-      "Spring Boot",
-      "PostgreSQL",
-      "Flyway",
-      "JWT",
-      "Vue 3",
-      "Vite",
-    ],
-  },
-  {
     id: "printz",
-    number: "02",
+    number: "01",
     name: "PrintZ",
     tagline: "Multi-Branch Printing & Payment Management Platform",
+    label: "NavaNala client project",
     summary:
       "A full-stack platform that runs a multi-branch printing business from order to settlement.",
     highlights: [
-      "Built modular APIs and React screens for sale orders, job orders, design, production and delivery.",
+      "Built 400+ modular REST endpoints and React screens, including sale orders, job orders, design, production and delivery.",
       "Covered invoicing, POS, inventory, attendance and salary.",
       "Secured APIs with access and refresh tokens, page-level permissions, branch data isolation and rate limiting.",
       "Documented the APIs with OpenAPI and Swagger UI.",
@@ -86,13 +59,14 @@ export const projects: Project[] = [
   },
   {
     id: "navanala",
-    number: "03",
+    number: "02",
     name: "NavaNala",
     tagline: "Corporate TV Dashboard & Content Management Suite",
+    label: "NavaNala project",
     summary:
       "REST APIs that power an office TV dashboard with announcements, meetings, recognitions and visitor greetings.",
     highlights: [
-      "Built an aggregated /api/dashboard/tv endpoint combining eight business domains into one payload for continuous TV displays.",
+      "Built 80+ REST endpoints, including one that combines 8 business domains into 1 payload for continuous TV displays.",
       "Built the React TV display and admin console with JWT-based admin sign-in.",
       "Added global exception handling, validation and structured logging.",
       "Designed the PostgreSQL data model with indexes through Entity Framework Core.",
@@ -115,16 +89,17 @@ export const projects: Project[] = [
   },
   {
     id: "sabcotcloth",
-    number: "04",
+    number: "03",
     name: "SAB CotCloth",
     tagline: "Garments Platform Backend",
+    label: "NavaNala project",
     summary:
       "A clean-architecture API handling login, users, permissions, concern-wise access and audit logs.",
     highlights: [
-      "Built role rights with per-user additions and blocks.",
+      "Developed 50+ endpoints, with role rights and per-user additions and blocks.",
       "Added temporary date-bound access, device session limits and idle logout.",
       "Recorded automatic change history and security event logs.",
-      "Integrated external employee and concern APIs.",
+      "Integrated external employee and concern APIs and wrote 80 unit tests.",
     ],
     workflow: [
       "Login with Bio ID",
@@ -143,6 +118,37 @@ export const projects: Project[] = [
       "JWT",
       "BCrypt",
       "xUnit",
+    ],
+  },
+  {
+    id: "hrms",
+    number: "04",
+    name: "HRMS",
+    tagline: "Multi-Tenant Human Resource Management System",
+    label: "Personal project",
+    summary:
+      "A platform where many companies manage their HR work, with each company's data kept separate using PostgreSQL Row-Level Security.",
+    highlights: [
+      "Developed 100+ REST endpoints for employees, attendance, leave, payroll, recruitment, expenses and appraisals.",
+      "Applied PostgreSQL Row-Level Security to 40+ of 53 tables and built a separate platform console for company onboarding.",
+      "Designed role- and user-level access control with record scope and reviewed approvals of sensitive access.",
+      "Added password re-verification and maker-checker approval for payroll and bank details.",
+    ],
+    workflow: [
+      "Company onboarding",
+      "Admin sets roles and users",
+      "Daily HR operations",
+      "Approvals and payroll",
+      "Reports and audit",
+    ],
+    technologies: [
+      "Java 21",
+      "Spring Boot",
+      "PostgreSQL",
+      "Flyway",
+      "JWT",
+      "Vue 3",
+      "Vite",
     ],
   },
 ];
